@@ -1,19 +1,22 @@
 
 
-Nombre de la institución:Tecnologico de Milpa Alta II
+### Nombre de la institución:Tecnologico de Milpa Alta II
 
-Materia: Fundamentos de Ingenieria de Software
+### Materia: Fundamentos de Ingenieria de Software
 
-Práctica: Respaldo, restauración y recuperación de datos mediante registros binarios en MariaDB
+### Alumno(a): Meza Galvan Xochitl Valeria
 
-Alumno(a): Meza Galvan Xochitl Valeria
+### Docente:Ing. Diego Alberto Bollas Paredes
 
-Docente:Ing. Diego Alberto Bollas Paredes
-
-Fecha: 30 de noviembre de 2026
+### Fecha: 30 de noviembre de 2026
 
 # Práctica 1: Tu primer repositorio, de local a GitHub
+---
+### **Introducción**
 
+En esta práctica se aprenderá a utilizar Git y GitHub como herramientas fundamentales para el control de versiones y la administración de proyectos de software. Se realizarán diferentes actividades, como la creación de un repositorio local, la elaboración y modificación de archivos, el registro de cambios mediante commits y la revisión del historial de versiones. Asimismo, se aprenderá a conectar un repositorio local con GitHub para subir los archivos y mantener un respaldo del proyecto en la nube. Con estas actividades se busca comprender la importancia del control de versiones y adquirir conocimientos básicos para organizar y administrar proyectos de programación.
+
+---
 **Objetivo:** crear un proyecto, guardar varias versiones con commits, revisar el historial y subirlo a GitHub.
 **Duración estimada:** 20-25 minutos.
 **Comandos que usarás:** `init`, `status`, `add`, `commit`, `log`, `diff`, `remote`, `push`.
@@ -159,3 +162,7 @@ git push -u origin master
 Crea un archivo `.gitignore` que ignore los archivos `*.log` y la carpeta `secretos/`. Crea un archivo `prueba.log` y verifica con `git status` que Git **no** lo muestra. Luego haz commit y push del `.gitignore`.
 
 ![](./imagenes/Captura%20de%20pantalla%202026-11-30%20220027.png)
+
+---
+### **Conclusión**
+Al finalizar esta práctica, se logró comprender el funcionamiento básico de Git y GitHub, así como la importancia de utilizar estas herramientas durante el desarrollo de proyectos de software. Se aprendió a crear repositorios, agregar archivos, registrar modificaciones mediante commits, consultar el historial de cambios y subir un proyecto a GitHub. Además, se conoció la utilidad del archivo .gitignore para evitar que determinados archivos o carpetas sean incluidos en el seguimiento del repositorio. En conclusión, esta práctica permitió desarrollar habilidades para administrar proyectos de manera organizada, mantener un control de sus diferentes versiones y contar con un respaldo de los archivos en una plataforma en línea.
