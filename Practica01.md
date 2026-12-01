@@ -1,3 +1,17 @@
+
+
+Nombre de la institución:Tecnologico de Milpa Alta II
+
+Materia: Fundamentos de Ingenieria de Software
+
+Práctica: Respaldo, restauración y recuperación de datos mediante registros binarios en MariaDB
+
+Alumno(a): Meza Galvan Xochitl Valeria
+
+Docente:Ing. Diego Alberto Bollas Paredes
+
+Fecha: 30 de noviembre de 2026
+
 # Práctica 1: Tu primer repositorio, de local a GitHub
 
 **Objetivo:** crear un proyecto, guardar varias versiones con commits, revisar el historial y subirlo a GitHub.
@@ -143,3 +157,5 @@ git push -u origin master
 ## Extra
 
 Crea un archivo `.gitignore` que ignore los archivos `*.log` y la carpeta `secretos/`. Crea un archivo `prueba.log` y verifica con `git status` que Git **no** lo muestra. Luego haz commit y push del `.gitignore`.
+
+![](./imagenes/Captura%20de%20pantalla%202026-11-30%20220027.png)
