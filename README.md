@@ -6,4 +6,8 @@ Autor: MATILDE
 
 
 
+<<<<<<< HEAD
 Autor: PAPOI
+=======
+Autor: MATILDE
+>>>>>>> version-a
